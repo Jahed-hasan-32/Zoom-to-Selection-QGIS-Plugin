@@ -1,0 +1,17 @@
+[general]
+name=Quick Zoom
+qgisMinimumVersion=3.16
+qgisMaximumVersion=3.99
+supportsQt6=True
+description=Universal QGIS (PyQt5 & PyQt6 compatible) Quick Zoom navigator at 1:128 scale with field search & match counter, Show All / Show Selected Features bottom-left mode selector, QGIS Attribute Form Value Map / Relation dropdown support in table editing, Bring to Top layer action, clean column sort menu, single-feature map highlight, and arrow-key navigation.
+version=1.1.0
+author=MD Jahed Hasan
+email=jahed.acad@gmail.com
+about=Compatible with QGIS 3.16 to 3.40+ (Qt5 & Qt6): zooms to features at 1:128 scale, searches and selects features by chosen field, supports QGIS Attribute Form dropdown widgets (ValueMap, ValueRelation, CheckBox, etc.) directly inside Quick Zoom cell editing, ensures layer visibility, lets you bring the active layer to the top of the Layers panel, provides a 2-option column header sort menu (Sort Ascending / Sort Descending), highlights ONLY the active feature on the map canvas, and supports mouse + arrow-key navigation.
+homepage=https://github.com/Jahed-hasan-32/Zoom-to-Selection-QGIS-Plugin
+repository=https://github.com/Jahed-hasan-32/Zoom-to-Selection-QGIS-Plugin
+tracker=https://github.com/Jahed-hasan-32/Zoom-to-Selection-QGIS-Plugin/issues
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
